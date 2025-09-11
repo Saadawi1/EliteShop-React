@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@300&display=swap');
+.nav{
+  @apply text-slate-600  transition duration-200;
+}
+
+.active:not(.icon){
+  @apply bg-orange-400/90 text-white font-semibold p-1 rounded-md  transition-all border-orange-500 ;
+}
+a:hover:not(.active){
+  @apply text-orange-400/90 transition duration-200;
+}
+.link-mobile:hover{
+  @apply text-orange-400/90 transition duration-200;
+}
